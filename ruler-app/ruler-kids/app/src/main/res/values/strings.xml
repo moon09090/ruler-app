@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ruler Kids</string>
+    <string name="accessibility_service_description">Lets Ruler Kids enforce app time limits and
+        blocks set by your parent/guardian in the Ruler app. This service only reads which app is
+        currently in the foreground — it cannot read screen content.</string>
+    <string name="monitoring_notification_title">Ruler Kids is active</string>
+    <string name="monitoring_notification_text">Location sharing and parental controls are on.</string>
+</resources>
